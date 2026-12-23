@@ -7,11 +7,11 @@ TON DNS image generator used by MyTonWallet.
 Images are published by GitHub Actions to GHCR under the MyTonWallet organization:
 
 ```bash
-docker pull ghcr.io/mytonwallet-org/dns-image-gen:master
+docker pull ghcr.io/mywallet-org/dns-image-gen:master
 ```
 
 Every push to `master` also publishes an immutable branch+SHA tag such as
-`ghcr.io/mytonwallet-org/dns-image-gen:master-<short-sha>`.
+`ghcr.io/mywallet-org/dns-image-gen:master-<short-sha>`.
 
 ## Run locally
 
